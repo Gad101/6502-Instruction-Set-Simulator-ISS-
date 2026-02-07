@@ -1,0 +1,21 @@
+1- Fibonacci Sequence Generator - Generates first 10 Fibonacci numbers using loops and addition
+2- String Reverser - Reverses a string in-place using two-pointer technique
+3- Bubble Sort - Sorts an array of 8 numbers with nested loops
+4- Prime Number Checker - Determines if a number is prime using trial division
+5- Find Maximum Number - Find the maximum element in an array
+6- Binary Search - Searches for a value in a sorted array efficiently
+7- Matrix Addition - Adds two 2x2 matrices element by element
+8- Password Checker - Compares two strings character by character
+9- Simple Demo - System call demonstration (puts, putc, puthex8, exit)
+10- Multiple system calls with formatted output
+
+Uses puts to print "Hello!\n"
+Uses putc to print character 'A'
+Uses puthex8 to print 0xFF in hex
+Uses exit with code 0
+10- Number Display
+
+Uses puts to print "Value: "
+Uses puthex8 to print 0x42 in hex
+Uses putc multiple times to print '=' characters
+Uses exit with code 5
